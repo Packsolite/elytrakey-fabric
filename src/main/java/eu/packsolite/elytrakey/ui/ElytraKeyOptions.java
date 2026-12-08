@@ -91,8 +91,8 @@ public class ElytraKeyOptions extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor extractor, int mouseX, int mouseY, float delta) {
-		super.extractRenderState(extractor, mouseX, mouseY, delta);
+	public void extractRenderState(GuiGraphicsExtractor extractor) {
+		super.extractRenderState(extractor);
 		extractor.centeredText(font, title, width / 2, 15, -1);
 		extractor.centeredText(font, autoEquipText, width / 2 - 10, height / 6 + yOffset + 30, -1);
 	}
